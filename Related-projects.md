@@ -5,5 +5,8 @@
 - [TermKit](https://github.com/unconed/TermKit), abandoned WebKit-based lots of neat UI ideas
 - [iTerm2](https://www.iterm2.com/), OSX only, v3 does some clever stuff to integrate with the underlying shell
 - [A Whole New World](https://www.destroyallsoftware.com/talks/a-whole-new-world), a talk about an app with a lot of ideas
+- [HyperTerm](https://hyperterm.org/), JS-based, seems to mostly be JS styling around a plain terminal emulator (?)
+- [Black Screen](https://github.com/shockone/black-screen), JS-based, lots of neat-looking ideas
+
 
 ...there are lots more, but I kept forgetting to write them down, so hopefully this will be a start.
