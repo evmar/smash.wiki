@@ -8,5 +8,7 @@
 - [HyperTerm](https://hyperterm.org/), JS-based, seems to mostly be JS styling around a plain terminal emulator (?)
 - [Black Screen](https://github.com/shockone/black-screen), JS-based, lots of neat-looking ideas
 
+Shells:
+- [Awkward](https://github.com/iostreamer-X/Awkward), adds JS functions
 
 ...there are lots more, but I kept forgetting to write them down, so hopefully this will be a start.
