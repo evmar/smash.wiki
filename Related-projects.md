@@ -12,3 +12,5 @@ Shells:
 - [Awkward](https://github.com/iostreamer-X/Awkward), adds JS functions
 
 ...there are lots more, but I kept forgetting to write them down, so hopefully this will be a start.
+
+- https://github.com/gnunn1/terminix
