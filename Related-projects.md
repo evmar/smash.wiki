@@ -17,3 +17,4 @@ Shells:
 - https://github.com/uobikiemukot/yaft
 - https://github.com/jwilm/alacritty
 - https://github.com/kovidgoyal/kitty
+- http://www.dmst.aueb.gr/dds/sw/dgsh/
