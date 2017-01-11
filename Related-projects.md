@@ -18,3 +18,4 @@ Shells:
 - https://github.com/jwilm/alacritty
 - https://github.com/kovidgoyal/kitty
 - http://www.dmst.aueb.gr/dds/sw/dgsh/
+- https://github.com/stonewell/pymterm
