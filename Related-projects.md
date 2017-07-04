@@ -20,3 +20,4 @@ Shells:
 - http://www.dmst.aueb.gr/dds/sw/dgsh/
 - https://github.com/stonewell/pymterm
 - https://github.com/ergonomica/ergonomica
+- https://elvish.io/
