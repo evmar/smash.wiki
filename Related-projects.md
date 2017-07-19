@@ -21,3 +21,6 @@ Shells:
 - https://github.com/stonewell/pymterm
 - https://github.com/ergonomica/ergonomica
 - https://elvish.io/
+
+Terminal benchmarking
+- https://danluu.com/term-latency/
