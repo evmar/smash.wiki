@@ -24,4 +24,7 @@ Shells:
 - https://elvish.io/
 
 Terminal benchmarking
-- https://danluu.com/term-latency/
+- https://danluu.com/term-latency
+
+Design
+- https://code.visualstudio.com/blogs/2017/10/03/terminal-renderer
