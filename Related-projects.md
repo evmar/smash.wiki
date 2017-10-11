@@ -23,6 +23,7 @@ Shells:
 - https://github.com/ergonomica/ergonomica
 - https://elvish.io/
 - http://extraterm.org/
+- https://github.com/ericfreese/rat
 
 Terminal benchmarking
 - https://danluu.com/term-latency
