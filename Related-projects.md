@@ -24,6 +24,7 @@ Shells:
 - https://elvish.io/
 - http://extraterm.org/
 - https://github.com/ericfreese/rat
+- https://i.redd.it/bo7x2nuscdvz.jpg
 
 Terminal benchmarking
 - https://danluu.com/term-latency
