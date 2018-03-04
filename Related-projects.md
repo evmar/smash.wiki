@@ -25,6 +25,7 @@ Shells:
 - http://extraterm.org/
 - https://github.com/ericfreese/rat
 - https://github.com/dundalek/closh
+- https://github.com/redox-os/ion
 
 Terminal benchmarking
 - https://danluu.com/term-latency
