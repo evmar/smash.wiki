@@ -26,6 +26,7 @@ Shells:
 - https://github.com/ericfreese/rat
 - https://github.com/dundalek/closh
 - https://github.com/redox-os/ion
+- https://mistertea.github.io/EternalTerminal/
 
 Terminal benchmarking
 - https://danluu.com/term-latency
