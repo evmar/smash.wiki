@@ -27,6 +27,7 @@ Shells:
 - https://github.com/dundalek/closh
 - https://github.com/redox-os/ion
 - https://mistertea.github.io/EternalTerminal/
+- https://sw.kovidgoyal.net/kitty/
 
 Terminal benchmarking
 - https://danluu.com/term-latency
