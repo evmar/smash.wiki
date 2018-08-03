@@ -28,6 +28,7 @@ Shells:
 - https://github.com/redox-os/ion
 - https://mistertea.github.io/EternalTerminal/
 - https://sw.kovidgoyal.net/kitty/
+- http://domterm.org/
 
 Terminal benchmarking
 - https://danluu.com/term-latency
