@@ -29,6 +29,7 @@ Shells:
 - https://mistertea.github.io/EternalTerminal/
 - https://sw.kovidgoyal.net/kitty/
 - http://domterm.org/
+- https://github.com/liamg/aminal
 
 Terminal benchmarking
 - https://danluu.com/term-latency
