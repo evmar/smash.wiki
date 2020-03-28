@@ -37,3 +37,6 @@ Terminal benchmarking
 
 Design
 - https://code.visualstudio.com/blogs/2017/10/03/terminal-renderer
+
+Terminal features:
+- https://gist.github.com/egmontkob/eb114294efbcd5adb1944c9f3cb5feda
