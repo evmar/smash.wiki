@@ -31,6 +31,7 @@ Shells:
 - https://sw.kovidgoyal.net/kitty/
 - http://domterm.org/
 - https://github.com/liamg/aminal
+- https://9fans.github.io/plan9port/man/man1/9term.html
 
 Terminal benchmarking
 - https://danluu.com/term-latency
