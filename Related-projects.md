@@ -12,6 +12,7 @@ Shells:
 - [Awkward](https://github.com/iostreamer-X/Awkward), adds JS functions
 - http://www.oilshell.org/
 - https://github.com/andrewchambers/janetsh
+- https://github.com/geophile/marcel
 
 ...there are lots more, but I kept forgetting to write them down, so hopefully this will be a start.
 
