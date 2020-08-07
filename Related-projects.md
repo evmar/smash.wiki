@@ -33,6 +33,7 @@ Shells:
 - http://domterm.org/
 - https://github.com/liamg/aminal
 - https://9fans.github.io/plan9port/man/man1/9term.html
+- https://github.com/liljencrantz/crush
 
 Terminal benchmarking
 - https://danluu.com/term-latency
